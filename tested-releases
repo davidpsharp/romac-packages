@@ -7,15 +7,18 @@
 # tested set), and used from there once Andy's repository has moved on. Each
 # check fetches this list from that repository's main branch, so a new tested
 # set reaches RoMacs already out there.
-# To move on: in a test data folder, RUNWAY_ALLOW_UNTESTED=1, Updates, test,
+# To move on: first tools/keep-rol-packages (copies every new build to that repository at
+# once; nothing is tested before it's kept), then in a test data folder, RUNWAY_ALLOW_UNTESTED=1, Updates, test,
 # then "tools/runway-update DATA pin https://github.com/davidpsharp/romac-packages/releases/download/TAG",
 # upload those .debs to release TAG, and replace these lines here and in that
 # repository's tested-releases.
-# Tested: ROM 5.31-30, support 1.0.0081-1, HardDisc4 1.0.0072-1 (the set of
-# 21 November 2026, release debs-2026-11-21): used day to day by David from
-# 21 November and tested with RISC3D (TORCS on the Mac's GPU) on 22 November;
-# HardDisc4 1.0.0072 is the first with !RISC3D. Before it: 1.0.0057
-# (release baseline-2026-11-16), what RoMac first shipped.
-riscos-rom 5.31-30 0778b6e3f8940e8f614f94cdbe6f2b2f672e5e61b2e2ed0f9cd7f0080e672e63 https://github.com/davidpsharp/romac-packages/releases/download/debs-2026-11-21/riscos-rom_5.31-30_arm64.deb
-riscos-support 1.0.0081-1 aba61ceda382b19c1bd570cc421a90bb0ba0103516ef92ecc6d82457218599cf https://github.com/davidpsharp/romac-packages/releases/download/debs-2026-11-21/riscos-support_1.0.0081-1_arm64.deb
-riscos-harddisc 1.0.0072-1 695a16b49f1fc16fe0e0272e77eeb2f3262b155fc0a632ba8777a869b954cad7 https://github.com/davidpsharp/romac-packages/releases/download/debs-2026-11-21/riscos-harddisc_1.0.0072-1_all.deb
+# Tested: ROM 5.31-33, support 1.0.0095-1, HardDisc4 1.0.0081-1 (release debs-2026-11-28):
+# the first public release of RoMac and RoWin ships it (David, 28 November). Support
+# 1.0.0095-1 (5 December, NativeSupport 0.51, for MesaLibs 20.3.5-27) replaced 1.0.0093-1
+# (David, 6 December), which had left Andy's repository before it was kept; RoMac Test ran
+# 1.0.0093-1 from 27 November. Before it: ROM 5.31-30,
+# support 1.0.0081-1, HardDisc4 1.0.0072-1 (debs-2026-11-21), the first with !RISC3D; and
+# 1.0.0057 (baseline-2026-11-16), what RoMac first shipped.
+riscos-rom 5.31-33 f8fc442f8a99843a38ac48f6add31bebf80d0bdfa894b4d0103a258f88ba7416 https://github.com/davidpsharp/romac-packages/releases/download/debs-2026-11-28/riscos-rom_5.31-33_arm64.deb
+riscos-support 1.0.0095-1 9b76213b874de9bfe2e66a472e04c75b5c332c3dbae8294a3fc1be66000ed8f8 https://github.com/davidpsharp/romac-packages/releases/download/debs-2026-11-28/riscos-support_1.0.0095-1_arm64.deb
+riscos-harddisc 1.0.0081-1 cebc3811822790557d3f160c8388d3e52c93a6e4aa4e108b9fd0fa6c97d54888 https://github.com/davidpsharp/romac-packages/releases/download/debs-2026-11-28/riscos-harddisc_1.0.0081-1_all.deb
